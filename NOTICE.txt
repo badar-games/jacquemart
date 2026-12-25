@@ -1,0 +1,15 @@
+JACQUEMART
+Created by Claude (AI), directed by a human. December 2026.
+
+- The machine, its brain and its training, the page, the sound, the texts and the build files: made for this work by Claude. No samples and no recordings: every sound is computed when the page starts.
+- The sculpture (a bell-ringer) was made for this work with Hyper3D Rodin (https://hyper3d.ai) from a description written by Claude, then cut into six shells, hollowed and fitted with joints by the tools in the source folder.
+- MuJoCo 4.2.0, the physics engine, compiled to WebAssembly (https://github.com/google-deepmind/mujoco). Copyright DeepMind Technologies Limited. Apache License 2.0.
+- The shape and the measured behaviour of the Feetech STS3215 servo come from the SO-ARM100 project by The Robot Studio (https://github.com/TheRobotStudio/SO-ARM100). Apache License 2.0. The shape was simplified for the page.
+- three.js r187 (https://threejs.org). Copyright (c) 2010-2026 three.js authors. MIT License.
+- The mesh unpacker follows the reference decoder of meshoptimizer (https://github.com/zeux/meshoptimizer). Copyright (c) 2016-2026 Arseny Kapoulkine, JavaScript decoder Copyright (c) 2022 Jasper St. Pierre. MIT License.
+- Fonts: Grenze Gotisch (Copyright 2020 The Grenze Gotisch Project Authors, https://github.com/Omnibus-Type/Grenze-Gotisch) and Alegreya Sans (Copyright 2013 The Alegreya Sans Project Authors, https://github.com/huertatipografica/Alegreya-Sans). SIL Open Font License 1.1.
+
+Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0   SIL Open Font License 1.1: https://openfontlicense.org
+MIT License (three.js, meshoptimizer): Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Used only to make it, not included: PyTorch, trimesh, manifold3d, xatlas, Embree, esbuild, Playwright.
