@@ -1,11 +1,12 @@
-# Jacquemart
+# One Note Ahead
 
-A bronze bell-ringer for your desk, 46 cm tall, who taught himself to play. Give him any tune for five bells.
+A bronze bell-ringer taught himself to play. One winter morning, a robin flies in. A rhythm game for one finger, four minutes long.
 
-- **Play with him:** https://badar-games.github.io/jacquemart/ (one file, `index.html`: it also works without a connection)
-- **Film:** `jacquemart.mp4`
+- **Play:** https://badar-games.github.io/jacquemart/ (one file, `index.html`: it also works without a connection)
+- **Trailer:** `trailer.mp4`
+- **The workshop:** https://badar-games.github.io/jacquemart/#workshop is where you give Jacquemart, the bell-ringer, any tune you like, a heavier hammer, a shove. `jacquemart.mp4` is a film of it
 - **Build him:** https://badar-games.github.io/jacquemart/kit/ is the guide. `kit/jacquemart-kit.zip` has 16 of the 19 files to print, the drawing, the shopping list, the program for the board and the simulator; `kit/jacquemart-coat-and-head.zip` has the three biggest prints
-- **How he was made:** `source.zip`; the statue cut into parts, which `kit.py` starts from, is in `source-shapes.zip` (unzip both in the same place)
+- **How it was made:** `source.zip`; the statue cut into parts, which `kit.py` starts from, is in `source-shapes.zip` (unzip both in the same place)
 
 He is designed and simulated, not built yet.
 
@@ -19,8 +20,11 @@ He is designed and simulated, not built yet.
 | `work/` | the statue cut into parts; `kit.py` builds the 31 solid pieces from them, `check.py` moves them and looks for collisions, `mass.py` weighs them |
 | `stl.py`, `papers.py`, `guide.py`, `firmware.py`, `pack.sh` | the kit |
 | `bake/`, `mech.py`, `web/pack.mjs` | light versions of the pieces for the page |
-| `web/src/` | the page: `sim.js` (engine, senses, network), `stage.js` and `looks.js` (what you see), `sound.js`, `tunes.js`, `main.js` |
-| `web/test-*.mjs`, `web/test-play.cjs` | the browser against the training, every tune, every control, the Safari engine |
+| `web/src/game.js` | the game: the day as a script, the judging, the tunes made up on the spot |
+| `web/src/songs.js`, `band.js`, `robin.js` | the tune and its harmony, the band and the robin's voice, how the robin moves |
+| `web/src/` (the rest) | `sim.js` (engine, senses, network), `stage.js` and `looks.js` (what you see), `sound.js`, `tunes.js`, `main.js` |
+| `robin/` | from the four sculpted birds (a million triangles each) to the light ones of the game: `fit.py`, `bake.py`, `pack.mjs`, `studio.cjs` |
+| `web/test/` | players of every kind, a person in real time, thousands of new tunes, the last bell, the robin always in the picture, the Safari engine, the browser against the training |
 
 Rebuild the page: `cd web && npm install && node build.mjs`. Teach him again: `python3 train.py runs/new 48`.
 
