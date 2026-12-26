@@ -2,10 +2,10 @@
 
 A bronze bell-ringer taught himself to play. One winter morning, a robin flies in. A rhythm game for one finger, four minutes long.
 
-- **Play:** https://badar-games.github.io/jacquemart/ (one file, `index.html`: it also works without a connection)
+- **Play:** https://rintocco.github.io/jacquemart/ (one file, `index.html`: it also works without a connection)
 - **Trailer:** `trailer.mp4`
-- **The workshop:** https://badar-games.github.io/jacquemart/#workshop is where you give Jacquemart, the bell-ringer, any tune you like, a heavier hammer, a shove. `jacquemart.mp4` is a film of it
-- **Build him:** https://badar-games.github.io/jacquemart/kit/ is the guide. `kit/jacquemart-kit.zip` has 16 of the 19 files to print, the drawing, the shopping list, the program for the board and the simulator; `kit/jacquemart-coat-and-head.zip` has the three biggest prints
+- **The workshop:** https://rintocco.github.io/jacquemart/#workshop is where you give Jacquemart, the bell-ringer, any tune you like, a heavier hammer, a shove. `jacquemart.mp4` is a film of it
+- **Build him:** https://rintocco.github.io/jacquemart/kit/ is the guide. `kit/jacquemart-kit.zip` has 16 of the 19 files to print, the drawing, the shopping list, the program for the board and the simulator; `kit/jacquemart-coat-and-head.zip` has the three biggest prints
 - **How it was made:** `source.zip`; the statue cut into parts, which `kit.py` starts from, is in `source-shapes.zip`, the storyteller's lines in `source-voice.zip` (unzip all three in the same place)
 
 He is designed and simulated, not built yet.
